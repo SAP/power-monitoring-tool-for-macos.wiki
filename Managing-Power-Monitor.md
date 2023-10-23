@@ -1,4 +1,6 @@
-It is possible to manage the following settings for **Power Monitor**. An example configuration profile is available via the link below:
+It is possible to manage the following settings for **Power Monitor** using a macOS configuration profile. An example configuration profile is available via the link below:
+
+
 
 key:     **ShowCarbon**<br>
 value:   boolean
