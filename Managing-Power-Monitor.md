@@ -1,0 +1,59 @@
+It is possible to manage the following settings for **Power Monitor**. An example configuration profile is available via the link below:
+
+key:     **ShowCarbon**<br>
+value:   boolean
+
+Forces the display of the carbon footprint if the option is set to true. If this option is set to false, the display of the carbon footprint is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key: 	**CarbonRegions**<br>
+value: 	dictionary
+
+The dictionary must contain ISO country codes (alpha-2 codes like "DE" or alpha-3 codes like "DEU") as the keys along with the respective carbon intensity float values (in gCO2eq/kWh). You may obtain carbon intensity data from [GitHub](https://github.com/owid/co2-data) 
+<br>
+e.g.:
+
+```
+<key>CarbonRegions</key>
+<dict>
+	<key>ARE</key>
+	<real>162</real>
+	<key>ARG</key>
+	<real>196</real>
+	<key>AUS</key>
+	…
+	<key>ZAF</key>
+	<real>315</real>
+</dict>
+```
+
+<br>
+key:     **ShowAverage** <br>
+value:   boolean
+
+Forces the display of the average line of the power graph if set to true, otherwise the display of the average line is disabled. Once this setting has been configured, the setting cannot be changed
+by the user.
+
+
+key:     **ShowDayMarkers** <br>
+value:   boolean
+
+Forces the display of the day markers of the power graph if set to true, otherwise the display of the day markers is disabled. Once this setting has been configured, the setting cannot be changed by the user
+
+
+key:     **GraphFillColor** <br>
+value:   data
+
+Forces the fill color of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key:     **GraphAverageLineColor** <br>
+value:   data
+
+Forces the color of the average line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key:     **GraphDayMarkerColor**<br>
+value:   data
+
+Forces the color of the day markers of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
