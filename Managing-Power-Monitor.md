@@ -29,8 +29,8 @@ e.g.:
 </dict>
 ```
 
-<br>
-key:     **ShowAverage** <br>
+
+<br>key:     **ShowAverage** <br>
 value:   boolean
 
 Forces the display of the average line of the power graph if set to true, otherwise the display of the average line is disabled. Once this setting has been configured, the setting cannot be changed
