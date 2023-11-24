@@ -1,6 +1,6 @@
 * Remove the following files:
 
- `/Applications/PowerMonitor.app`
+ `/Applications/Power Monitor.app`
 
  `/Users/Shared/Power Monitor`
 
