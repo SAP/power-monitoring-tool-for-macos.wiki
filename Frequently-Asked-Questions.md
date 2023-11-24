@@ -15,7 +15,7 @@ You can get the following values via the command-line
 
 `Precise location` as a boolean
 
-`Carbon footprint (in gCO2eq/h)` as a number with two decimals places
+`Carbon footprint (in gCO2eq/h)` as a number with two decimals places or `unavailable` if no CO2 data is calculated
 
 ### How do I register the `PowerMonitorDaemon` using the `--registerDaemon` command?
 
