@@ -6,10 +6,15 @@ You can run this by executing the following command in a Terminal session `/Appl
 ### What are the values that you can get via the command-line?
 
 You can get the following values via the command-line 
+
 `Average system power (in W)` as a number with two decimals places
+
 `Number of measurements` as a number
+
 `Country code` as an ISO country codes (alpha-2 code)
+
 `Precise location` as a boolean
+
 `Carbon footprint (in gCO2eq/h)` as a number with two decimals places
 
 ### How do I register the `PowerMonitorDaemon` using the `--registerDaemon` command?
