@@ -1,15 +1,24 @@
-### What is the purpose of the "--noGUI" command?
+### What is the purpose of the `--noGUI` command?
 
 The `--noGUI` command is used to run the command-line version of Power Monitor, allowing you to access and utilize its features without launching the graphical user interface (GUI).
 You can run this by executing the following command in a Terminal session `/Applications/Power\ Monitor.app/Contents/MacOS/Power\ Monitor --noGUI`
 
-### How do I register the PowerMonitorDaemon using the `--registerDaemon` command?
+### What are the values that you can get via the command-line?
 
-You can register the PowerMonitorDaemon with launch services by using the `--registerDaemon` command. This command not only registers the daemon but also starts it, enabling it to perform its tasks.
+You can get the following values via the command-line 
+`Average system power (in W)` as a number with two decimals places
+`Number of measurements` as a number
+`Country code` as an ISO country codes (alpha-2 code)
+`Precise location` as a boolean
+`Carbon footprint (in gCO2eq/h)` as a number with two decimals places
+
+### How do I register the `PowerMonitorDaemon` using the `--registerDaemon` command?
+
+You can register the `PowerMonitorDaemon` with launch services by using the `--registerDaemon` command. This command not only registers the daemon but also starts it, enabling it to perform its tasks.
 
 ### What does the `--unregisterDaemon` command do?
 
-The `--unregisterDaemon` command serves a dual purpose. It registers the PowerMonitorDaemon with launch services if it's not already registered, and it also terminates the daemon if it is currently running.
+The `--unregisterDaemon` command serves a dual purpose. It registers the `PowerMonitorDaemon` with launch services if it's not already registered, and it also terminates the daemon if it is currently running.
 
 ### Can I use the command-line version of Power Monitor in conjunction with the GUI version?
 
