@@ -1,4 +1,4 @@
-![PowerMonitorBanner](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/PowerMonitor.gif)
+![PowerMonitorBanner](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/banner.png)
 
 Welcome to the Power Monitor wiki! Please see the links below for assistance with the following topics:
 
