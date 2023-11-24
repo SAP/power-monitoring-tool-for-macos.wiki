@@ -1,3 +1,10 @@
-* Remove the following file:
+* Remove the following files:
 
  `/Applications/PowerMonitor.app`
+
+ `/Users/Shared/Power Monitor`
+ `/Library/LaunchDaemons/corp.sap.PowerMonitorDaemon.plist`
+ 
+ And the following files in each user's home folder
+`~/Library/Containers/corp.sap.PowerMonitor` 
+`~/Library/Group Containers/7R5ZEU67FQ.corp.sap.PowerMonitor`
