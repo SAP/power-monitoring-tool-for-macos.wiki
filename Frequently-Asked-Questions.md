@@ -29,6 +29,14 @@ The `--unregisterDaemon` command serves a dual purpose. It registers the `PowerM
 
 Yes, you can use both the command-line and GUI versions of Power Monitor simultaneously. The command-line version provides additional flexibility for automation and scripting, while the GUI version offers a more interactive user experience.
 
+### How can I reset the collected power consumption data?
+
+The data is stored under `/Users/Shared/Power Monitor`. Please unregister the Power Monitor Deamon first before deleting the file
+
+### How can I reset the API key that is used for the carbon footprint collection?
+
+You can delete the stored settings of the app in the User's Library folder `~/Library/Containers/corp.sap.PowerMonitor/Data/Library/Preferences/corp.sap.PowerMonitor.plist`
+
 ### Are there any advanced use cases for the command-line version of Power Monitor?
 
 Absolutely! The command-line version allows for advanced scripting and automation, making it useful for tasks like scheduling energy monitoring, integrating with other software, or collecting data for analysis.
