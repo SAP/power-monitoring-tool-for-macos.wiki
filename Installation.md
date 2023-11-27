@@ -1,2 +1,2 @@
-1. Download `Power Monitor`.
-2. Copy `Power Monitor` to to the Applications folder on your Mac.
+1. Download the `Power Monitor` installer package.
+2. Install `Power Monitor` onto your Mac.
