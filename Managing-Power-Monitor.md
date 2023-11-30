@@ -1,5 +1,4 @@
-It is possible to manage the following settings for **Power Monitor** using a macOS configuration profile. An example configuration profile is available inside the app's `Resources` folder.
-
+It is possible to manage the following settings for **Power Monitor** using a macOS configuration profile. An example configuration profile is available inside the app's `Resources` folder, with a similar profile available [here](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/example_profile/Power_Monitor.mobileconfig). The one stored inside the app will always be the most current version.
 
 
 key:     **ShowCarbon**<br>
