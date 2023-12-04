@@ -31,4 +31,4 @@ You can delete the stored application password of the app in the user's login Ke
 
 ### Are there any advanced use cases for the `--noGUI` mode of Power Monitor?
 
-Absolutely! The `--noGUI` mode allows for advanced scripting and automation, making it useful for tasks like scheduling energy monitoring, integrating with other software, or collecting data for analysis.
+Absolutely! The `--noGUI` mode allows for advanced scripting and automation, making it useful for tasks like scheduling energy monitoring, integrating with other software, or collecting data for analysis. For an example of using the `--noGUI` mode for collecting data for analysis, [please see this example Jamf Pro extension attribute](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/example_jamf_pro_extension_attribute/example_jamf_pro_extension_attribute.sh).
