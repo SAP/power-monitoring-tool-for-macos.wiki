@@ -58,3 +58,15 @@ key:     **GraphDayMarkerColor**<br>
 value:   data
 
 Forces the color of the day markers of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key:     **GraphPowerNapFillColor**<br>
+value:   data
+
+
+Forces the color of the Power Nap intervals of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+key:     **GraphPositionLineColor**<br>
+value:   data
+
+Forces the color of the position line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
