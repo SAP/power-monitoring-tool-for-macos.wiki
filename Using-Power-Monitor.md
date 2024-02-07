@@ -1,10 +1,10 @@
 
-Power Monitor’s daemon runs in the background and measures every 5 seconds. You can launch the “Power Monitor” Application to see the visualizations of the collected power consumption data.
+Power Monitor’s daemon runs in the background and measures every 5 seconds. You can launch the “Power Monitor” application to see the visualizations of the collected power consumption data.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_launched.png)
 
 You see the Mac’s current system power consumption as well as the highest and an average value. And the current time that is used for those calculations.
 
-You can customize Power Monitor’s appearance by opening the app’s Settings. There you can hide/unhide the average and markers for a day and customize the graph that is visualized.
+You can customize Power Monitor’s appearance by opening the app’s settings. There you can hide/unhide the average and markers for a day and customize the graph that is visualized.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_customize.png)
 
 If you choose to run Power Monitor in the background you have a permanent icon of a thunderbolt in the menu bar the displays the current and average system power used.
