@@ -39,7 +39,13 @@ by the user.
 key:     **ShowDayMarkers** <br>
 value:   boolean
 
-Forces the display of the day markers of the power graph if set to true, otherwise the display of the day markers is disabled. Once this setting has been configured, the setting cannot be changed by the user
+Forces the display of the day markers of the power graph if set to true, otherwise the display of the day markers is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key:     **MarkPowerNaps** <br>
+value:   boolean
+
+Forces the display of the Power Nap intervals in the power graph if set to true, otherwise the display of the Power Nap intervals is disabled. Once this setting has been configured, the setting cannot be changed by the user.
 
 
 key:     **GraphFillColor** <br>
