@@ -18,5 +18,5 @@ If you choose to run Power Monitor in the background you have a permanent icon o
 You can show the carbon footprint of your Mac’s power consumption too.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_carbon.png)
 
-You can either import carbon intensity data using a CSV file as described or provide API keys for real-time data. This requires that you approve Location Services for the app. Power Monitor currently supports API keys from CO2signal and Electricity Maps. Please refer to the Managing Power Monitor section to read how to manage carbon intensity data using a macOS configuration profile.
+You can either import carbon intensity data using a CSV file as described or provide API keys for real-time data. This requires that you approve Location Services for the app. Power Monitor currently supports API keys from Electricity Maps. Please refer to the Managing Power Monitor section to read how to manage carbon intensity data using a macOS configuration profile.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_carbon_co2signal.png)
