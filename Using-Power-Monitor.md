@@ -9,7 +9,6 @@ You will see the current system power consumption of your Mac, as well as the hi
 
 You can configure Power Monitor in the app's settings. In the **General** section you can set the app to run in background or to be opened automatically at login, set the energy price for a kilowatt hour (kWh) and delete all measurements.  
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_general.png)
-
 If you choose to run Power Monitor in the background you have a permanent icon of a thunderbolt in the menu bar the displays the current and average system power used.
 
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_background.png)
