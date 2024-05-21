@@ -4,6 +4,7 @@ Power Monitor's daemon runs in the background and measures power consumption eve
 You will see the current system power consumption of your Mac, as well as the highest and an average value, and the current time that is being used for these calculations.
 
 <br>
+
 **Settings**<br>
 
 You can configure Power Monitor in the app's settings. In the **General** section you can set the app to run in background or to be opened automatically at login, set the energy price for a kilowatt hour (kWh) and delete all measurements.  
