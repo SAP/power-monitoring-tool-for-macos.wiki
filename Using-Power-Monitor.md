@@ -13,6 +13,8 @@ If you choose to run Power Monitor in the background you have a permanent icon o
 
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_background.png)
 
+<br>
+
 You can enable or disable Power Nap in the **Power Nap** section. Here you can also specify if you want Power Monitor to ignore Power Naps and not measure power consumption during these periods. 
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_powernap.png)
 
