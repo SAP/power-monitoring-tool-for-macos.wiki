@@ -21,6 +21,8 @@ You can get the following values via the command-line
 
 `Carbon footprint (in gCO2eq/h)` as a number with two decimals places or `unavailable` if no CO2 data is calculated
 
+Please run the app with the `--help` argument to get a detailed list of all available options.
+
 ### How can I reset the collected power consumption data?
 
 Click the **Delete all measurements** button in the app's settings or remove the data file which is stored under `/Users/Shared/Power Monitor`.
