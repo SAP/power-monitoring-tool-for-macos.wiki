@@ -23,7 +23,7 @@ You can get the following values via the command-line
 
 ### How can I reset the collected power consumption data?
 
-The data is stored under `/Users/Shared/Power Monitor`.
+Click the **Delete all measurements** button in the app's settings or remove the data file which is stored under `/Users/Shared/Power Monitor`.
 
 ### How can I reset the API key that is used for the carbon footprint collection?
 
