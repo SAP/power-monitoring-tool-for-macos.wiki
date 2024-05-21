@@ -77,8 +77,8 @@ value:   data
 
 Forces the color of the position line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
 
-
-
+<br>
+<br>
 The following keys can be used to to manage the **PowerMonitorDaemon**:
 
 key:     **EnableJournal**<br>
