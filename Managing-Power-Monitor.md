@@ -79,7 +79,7 @@ Forces the color of the position line of the power graph. Once this setting has 
 
 <br>
 
-The following keys can be used to to manage the **PowerMonitorDaemon**:
+The following keys can be used to manage the **PowerMonitorDaemon**:
 
 key:     **EnableJournal**<br>
 value:   boolean
