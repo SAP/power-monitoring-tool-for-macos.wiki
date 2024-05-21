@@ -1,7 +1,6 @@
 
 Power Monitor's daemon runs in the background and measures power consumption every 5 seconds. You can launch the “Power Monitor” application to see the visualizations of the collected power consumption data.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_launched.png)
-
 You will see the current system power consumption of your Mac, as well as the highest and an average value, and the current time that is being used for these calculations.
 
 You can configure Power Monitor in the app's settings. Here you can set the app to run in background or to be opened automatically at login and enable or disable Power Nap.  
