@@ -29,32 +29,32 @@ e.g.:
 ```
 
 
-<br>key:     **ShowAverage** <br>
+<br>key:     **ShowAverage**<br>
 value:   boolean
 
 Forces the display of the average line of the power graph if set to true, otherwise the display of the average line is disabled. Once this setting has been configured, the setting cannot be changed
 by the user.
 
 
-key:     **ShowDayMarkers** <br>
+key:     **ShowDayMarkers**<br>
 value:   boolean
 
 Forces the display of the day markers of the power graph if set to true, otherwise the display of the day markers is disabled. Once this setting has been configured, the setting cannot be changed by the user.
 
 
-key:     **MarkPowerNaps** <br>
+key:     **MarkPowerNaps**<br>
 value:   boolean
 
 Forces the display of the Power Nap intervals in the power graph if set to true, otherwise the display of the Power Nap intervals is disabled. Once this setting has been configured, the setting cannot be changed by the user.
 
 
-key:     **GraphFillColor** <br>
+key:     **GraphFillColor**<br>
 value:   data
 
 Forces the fill color of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
 
 
-key:     **GraphAverageLineColor** <br>
+key:     **GraphAverageLineColor**<br>
 value:   data
 
 Forces the color of the average line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
@@ -76,3 +76,28 @@ key:     **GraphPositionLineColor**<br>
 value:   data
 
 Forces the color of the position line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+The following keys can be used to to manage the **PowerMonitorDaemon**:
+
+key:     **EnableJournal**<br>
+value:   boolean
+
+Force enables the journal function if the option is set to true. If this option is set to false, the journal function is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+
+key:     **JournalEntriesAutoDelete**<br>
+value:   integer
+
+Forces the interval for automatic deletion of journal entries. Once this setting has been configured, the setting cannot be changed by the user. Possible values and their meanings:
+                                    
+0 -> disables automatic deletion of journal entries
+1 -> automatically delete journal entries older than one month
+2 -> automatically delete journal entries older than six months
+3 -> automatically delete journal entries older than one year
+
+
+key:     **IgnorePowerNaps**<br>
+value:   boolean
+
+If set to true, PowerMonitorDaemon will not capture power data during Power Naps. So times where the Mac takes a Power Nap are treated like times the Mac is in sleep mode. Once this setting has been configured, the setting cannot be changed by the user.
