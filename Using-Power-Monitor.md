@@ -7,7 +7,7 @@ You will see the current system power consumption of your Mac, as well as the hi
 
 **Settings**<br>
 
-You can configure Power Monitor in the app's settings. In the **General** section you can set the app to run in background or to be opened automatically at login, set the energy price for a kilowatt hour (kWh) and delete all measurements.  
+You can configure Power Monitor in the app's settings. In the **General** section you can set the app to run in background or to be opened automatically at login and delete all measurements.  
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_general.png)
 If you choose to run Power Monitor in the background you have a permanent icon of a thunderbolt in the menu bar the displays the current and average system power used.
 
@@ -17,6 +17,9 @@ If you choose to run Power Monitor in the background you have a permanent icon o
 
 You can enable or disable Power Nap in the **Power Nap** section. Here you can also specify if you want Power Monitor to ignore Power Naps and not measure power consumption during these periods. 
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_powernap.png)
+
+In the **Costs** section you can set the energy price for a kilowatt hour (kWh) of energy and specify an alternative electricity tariff that applies at certain times.
+![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_costs.png)
 
 In the **View Options** section you can also customize Power Monitor's appearance. So you can hide/unhide the average line and markers for a day, highlight times your Mac took a Power Nap and customize the graph that is visualized.
 ![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_view.png)
