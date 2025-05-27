@@ -218,5 +218,71 @@ Forces the interval for automatic deletion of journal entries. Once this setting
 key:    IgnorePowerNaps
 value:  boolean
 ```
+
 If set to true, _PowerMonitorDaemon_ will not capture power data during Power Naps. So times where the Mac takes a Power Nap are treated like times the Mac is in sleep mode. Once this setting has been configured, the setting cannot be changed by the user.
 
+<a name="UseAltPrice"/>
+
+---------------------------------------------------------------------------
+```
+key:    UseAltPrice
+value:  boolean
+
+```
+When set to true, the times specified in `AltPriceSchedule` are given special treatment by _PowerMonitorDaemon_. This affects the current electricity price displayed in _PowerMonitor_ and in the journal. If this value is set, it can no longer be changed by the user. Neither can the `AltPriceSchedule` value.
+
+<a name="AltPriceSchedule"/>
+
+---------------------------------------------------------------------------
+```
+key:    AltPriceSchedule
+value:  dictionary
+```
+
+The dictionary contains a key for each day of the week, where the number 0 stands for Sunday, 1 for Monday, and so on. The corresponding value is of type array and contains integers for each hour of the day during which the alternative electricity tariff is to apply (0-23).
+
+```
+<key>AltPriceSchedule</key>
+<dict>
+   <key>0</key>
+   <array/>
+   <key>1</key>
+   <array>
+      <integer>9</integer>
+      <integer>10</integer>
+      <integer>11</integer>
+      <integer>12</integer>
+      <integer>13</integer>
+      <integer>14</integer>
+      <integer>15</integer>
+      <integer>16</integer>
+      <integer>17</integer>
+   </array>
+   <key>2</key>
+   <array>
+      <integer>0</integer>
+      <integer>1</integer>
+      <integer>2</integer>
+      <integer>3</integer>
+      <integer>4</integer>
+      <integer>5</integer>
+      <integer>6</integer>
+      <integer>7</integer>
+   </array>
+   <key>3</key>
+   <array>
+      <integer>18</integer>
+      <integer>19</integer>
+      <integer>20</integer>
+      <integer>21</integer>
+      <integer>22</integer>
+      <integer>23</integer>
+   </array>
+   <key>4</key>
+   <array/>
+   <key>5</key>
+   <array/>
+   <key>6</key>
+   <array/>
+</dict>
+```
