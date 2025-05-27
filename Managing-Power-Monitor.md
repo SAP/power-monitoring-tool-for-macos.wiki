@@ -7,9 +7,9 @@
 
 **Here you can find information about all app settings that can be configured using a configuration profile:**
 
-[AltElectricityPrice](#AltElectricityPrice)
+[AltElectricityPrice](#AltElectricityPrice)    
 [CarbonRegions](#CarbonRegions)   
-[ElectricityPrice](#ElectricityPrice)
+[ElectricityPrice](#ElectricityPrice)    
 [GraphAverageLineColor](#GraphAverageLineColor)   
 [GraphDayMarkerColor](#GraphDayMarkerColor)   
 [GraphFillColor](#GraphFillColor)   
