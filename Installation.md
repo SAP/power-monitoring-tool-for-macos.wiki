@@ -2,4 +2,4 @@
 
 <br/>
 
-1. Download and install the [latest Power Monitor installer package](https://github.com/SAP/power-monitoring-tool-for-macos/releases/latest).
+1. Download and install the [latest _Power Monitor_ installer package](https://github.com/SAP/power-monitoring-tool-for-macos/releases/latest).
