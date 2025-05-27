@@ -1,2 +1,5 @@
-1. Download the `Power Monitor` installer package [from the GitHub release page](https://github.com/SAP/power-monitoring-tool-for-macos/releases/latest).
-2. Install `Power Monitor` on your Mac.
+![PowerMonitorBanner](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/banner.png)
+
+<br/>
+
+1. Download and install the [latest Power Monitor installer package](https://github.com/SAP/power-monitoring-tool-for-macos/releases/latest).
