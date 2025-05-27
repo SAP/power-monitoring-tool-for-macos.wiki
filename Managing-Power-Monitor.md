@@ -127,11 +127,13 @@ value:  integer
 ```
 
 Forces the interval for automatic deletion of journal entries. Once this setting has been configured, the setting cannot be changed by the user. Possible values and their meanings:
-                                    
-0 -> disables automatic deletion of journal entries<br>
-1 -> automatically delete journal entries older than one month<br>
-2 -> automatically delete journal entries older than six months<br>
-3 -> automatically delete journal entries older than one year<br>
+
+```                                    
+0: disables automatic deletion of journal entries<br>
+1: automatically delete journal entries older than one month<br>
+2: automatically delete journal entries older than six months<br>
+3: automatically delete journal entries older than one year<br>
+```
 
 ---------------------------------------------------------------------------
 ```
