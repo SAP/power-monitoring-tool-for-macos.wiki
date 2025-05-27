@@ -148,6 +148,36 @@ value:  data
 
 Forces the color of the position line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
 
+<a name="ShowPrice"/>
+
+---------------------------------------------------------------------------
+```
+key:    ShowPrice
+value:  boolean
+```
+
+Forces _Power Monitor_ to display the electricity price instead of the power consumption. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="ElectricityPrice"/>
+
+---------------------------------------------------------------------------
+```
+key:    ElectricityPrice
+value:  floating point number
+```
+
+Forces the electricity price per kWh. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="AltElectricityPrice"/>
+
+---------------------------------------------------------------------------
+```
+key:    AltElectricityPrice
+value:  floating point number
+```
+
+Forces the alternative electricity price per kWh. Once this setting has been configured, the setting cannot be changed by the user.
+
 ---------------------------------------------------------------------------
 
 <br>
