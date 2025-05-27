@@ -1,17 +1,17 @@
-* Remove the following files:
+![PowerMonitorBanner](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/banner.png)
 
- `/Applications/Power Monitor.app`
+<br/>
 
- `/Users/Shared/Power Monitor`
+**The following files and folders must be deleted to completely uninstall _Power Monitor_**:
 
- `/Library/LaunchDaemons/corp.sap.PowerMonitorDaemon.plist`
- 
- And the following files in each user's home folder
+```
+/Applications/Power Monitor.app
+/Users/Shared/Power Monitor
+/Library/LaunchDaemons/corp.sap.PowerMonitorDaemon.plist
+~/Library/Containers/corp.sap.PowerMonitor
+~/Library/Group Containers/7R5ZEU67FQ.corp.sap.PowerMonitor
+```
 
-`~/Library/Containers/corp.sap.PowerMonitor` 
-
-`~/Library/Group Containers/7R5ZEU67FQ.corp.sap.PowerMonitor`
-
- And if an API-key has been set the following application password in a user's login Keychain
+If an API-key has been set, also delete the following application password from a user's login Keychain:
 
 `corp.sap.PowerMonitor`
