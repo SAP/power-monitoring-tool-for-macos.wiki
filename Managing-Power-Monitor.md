@@ -7,7 +7,9 @@
 
 **Here you can find information about all app settings that can be configured using a configuration profile:**
 
+[AltElectricityPrice](#AltElectricityPrice)
 [CarbonRegions](#CarbonRegions)   
+[ElectricityPrice](#ElectricityPrice)
 [GraphAverageLineColor](#GraphAverageLineColor)   
 [GraphDayMarkerColor](#GraphDayMarkerColor)   
 [GraphFillColor](#GraphFillColor)   
@@ -17,12 +19,15 @@
 [ShowAverage](#ShowAverage)   
 [ShowCarbon](#ShowCarbon)   
 [ShowDayMarkers](#ShowDayMarkers)   
+[ShowPrice](#ShowPrice)
 
 **Here you can find information about settings for the _PowerMonitorDaemon_ that can be configured using a configuration profile:**
 
+[AltPriceSchedule](#AltPriceSchedule)    
 [EnableJournal](#EnableJournal)   
 [IgnorePowerNaps](#IgnorePowerNaps)   
 [JournalEntriesAutoDelete](#JournalEntriesAutoDelete)   
+[UseAltPrice](#UseAltPrice)
 <br/>
 <a name="ShowCarbon"/>
 
