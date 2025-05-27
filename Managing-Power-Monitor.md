@@ -5,7 +5,26 @@
 
 ## Configuration profile keys
 
-**Here you can find information about all app settings that can be configured using a configuration profile.**
+**Here you can find information about all app settings that can be configured using a configuration profile:**
+
+[CarbonRegions](#CarbonRegions)   
+[GraphAverageLineColor](#GraphAverageLineColor)   
+[GraphDayMarkerColor](#GraphDayMarkerColor)   
+[GraphFillColor](#GraphFillColor)   
+[GraphPositionLineColor](#GraphPositionLineColor)   
+[GraphPowerNapFillColor](#GraphPowerNapFillColor)   
+[MarkPowerNaps](#MarkPowerNaps)   
+[ShowAverage](#ShowAverage)   
+[ShowCarbon](#ShowCarbon)   
+[ShowDayMarkers](#ShowDayMarkers)   
+
+**Here you can find information about settings for the _PowerMonitorDaemon_ that can be configured using a configuration profile:**
+
+[EnableJournal](#EnableJournal)   
+[IgnorePowerNaps](#IgnorePowerNaps)   
+[JournalEntriesAutoDelete](#JournalEntriesAutoDelete)   
+<br/>
+<a name="ShowCarbon"/>
 
 An example configuration profile is available inside the app's `Resources` folder, with a similar profile available [here](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/example_profile/Power_Monitor.mobileconfig). The one stored inside the app will always be the current version.
 
@@ -16,6 +35,8 @@ value:  boolean
 ```
 
 Forces the display of the carbon footprint if the option is set to true. If this option is set to false, the display of the carbon footprint is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="CarbonRegions"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -41,6 +62,8 @@ e.g.:
 </dict>
 ```
 
+<a name="ShowAverage"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    ShowAverage
@@ -50,6 +73,8 @@ value:  boolean
 Forces the display of the average line of the power graph if set to true, otherwise the display of the average line is disabled. Once this setting has been configured, the setting cannot be changed
 by the user.
 
+<a name="ShowDayMarkers"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    ShowDayMarkers
@@ -57,6 +82,8 @@ value:  boolean
 ```
 
 Forces the display of the day markers of the power graph if set to true, otherwise the display of the day markers is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="MarkPowerNaps"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -66,6 +93,8 @@ value:  boolean
 
 Forces the display of the Power Nap intervals in the power graph if set to true, otherwise the display of the Power Nap intervals is disabled. Once this setting has been configured, the setting cannot be changed by the user.
 
+<a name="GraphFillColor"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    GraphFillColor
@@ -73,6 +102,8 @@ value:  data
 ```
 
 Forces the fill color of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="GraphAverageLineColor"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -82,6 +113,8 @@ value:  data
 
 Forces the color of the average line of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
 
+<a name="GraphDayMarkerColor"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    GraphDayMarkerColor
@@ -90,6 +123,8 @@ value:  data
 
 Forces the color of the day markers of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
 
+<a name="GraphPowerNapFillColor"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    GraphPowerNapFillColor
@@ -97,6 +132,8 @@ value:  data
 ```
 
 Forces the color of the Power Nap intervals of the power graph. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="GraphPositionLineColor"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -112,6 +149,8 @@ Forces the color of the position line of the power graph. Once this setting has 
 
 The following keys can be used to manage the _PowerMonitorDaemon_:
 
+<a name="EnableJournal"/>
+
 ---------------------------------------------------------------------------
 ```
 key:    EnableJournal
@@ -119,6 +158,8 @@ value:  boolean
 ```
 
 Force enables the journal function if the option is set to true. If this option is set to false, the journal function is disabled. Once this setting has been configured, the setting cannot be changed by the user.
+
+<a name="JournalEntriesAutoDelete"/>
 
 ---------------------------------------------------------------------------
 ```
@@ -134,6 +175,8 @@ Forces the interval for automatic deletion of journal entries. Once this setting
 2: automatically delete journal entries older than six months<br>
 3: automatically delete journal entries older than one year<br>
 ```
+
+<a name="IgnorePowerNaps"/>
 
 ---------------------------------------------------------------------------
 ```
