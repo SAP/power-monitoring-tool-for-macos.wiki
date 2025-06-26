@@ -227,8 +227,8 @@ If set to true, _PowerMonitorDaemon_ will not capture power data during Power Na
 ```
 key:    UseAltPrice
 value:  boolean
-
 ```
+
 When set to true, the times specified in `AltPriceSchedule` are given special treatment by _PowerMonitorDaemon_. This affects the current electricity price displayed in _PowerMonitor_ and in the journal. If this value is set, it can no longer be changed by the user. Neither can the `AltPriceSchedule` value.
 
 <a name="AltPriceSchedule"/>
