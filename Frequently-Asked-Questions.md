@@ -29,7 +29,7 @@ Please run the app with the `--help` argument to get a detailed list of all avai
 
 ### How can I reset the collected power consumption data?
 
-Click the **Delete all measurements** button in the app's settings or remove the data file which is stored under `/Users/Shared/Power Monitor`.
+Click the **Delete all measurements** button in the app's settings.
 
 ### How can I reset the API key that is used for the carbon footprint collection?
 
