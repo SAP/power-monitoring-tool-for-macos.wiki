@@ -31,14 +31,16 @@ In the **Costs** section you can set the energy price for a kilowatt hour (kWh) 
 <img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_costs.png" width="612">
 
 In the **View Options** section you can also customize _Power Monitor's_ appearance. So you can hide/unhide the average line and markers for a day, highlight times your Mac took a Power Nap and customize the graph that is visualized.
-![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_view.png)
+
+<img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_view.png" width="612">
 
 You can show the carbon footprint of your Mac's power consumption too. This can be enabled in the **Carbon Footprint** section.
 
 <img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_settings_carbon.png" width="612">
 
 You can either import carbon intensity data using a CSV file as described or provide API keys for real-time data. This requires that you approve Location Services for the app. _Power Monitor_ currently supports API keys from Electricity Maps. Please refer to the Managing _Power Monitor_ section to read how to manage carbon intensity data using a macOS configuration profile.
-![](https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_carbon_co2signal.png)
+
+<img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_carbon_co2signal.png" width="612">
 
 The **Journal** section allows you to enable the journal function, which logs power consumption over a longer period of time. The automatic deletion of journal entries can also be configured here.
 
