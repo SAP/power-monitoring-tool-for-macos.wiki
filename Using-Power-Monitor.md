@@ -18,9 +18,9 @@ You can configure _Power Monitor_ in the app's settings. In the **General** sect
 
 If you choose to run _Power Monitor_ in the background you have a permanent icon of a thunderbolt in the menu bar the displays the current and average system power used.
 
-<img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_background.png" width="231">
+<img src="https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/readme_images/power_monitor_background.png" width="231"><br/>
 
-<br>
+<br/>
 
 You can enable or disable Power Nap in the **Power Nap** section. Here you can also specify if you want _Power Monitor_ to ignore Power Naps and not measure power consumption during these periods.
 
